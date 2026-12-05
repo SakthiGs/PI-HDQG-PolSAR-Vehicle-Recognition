@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the IEEE Access paper. Cite the repository commit used for archival evidence."
+title: "PI-HDQG — Physics-Informed Hierarchical Dual-Quantum Graph Learning for PolSAR Vehicle Recognition"
+type: software
+authors:
+  - family-names: Gunasekar
+    given-names: Sakthi Prabhu
+  - family-names: Rangarajan
+    given-names: Prasanna Kumar
+repository-code: "https://github.com/SakthiGs/PI-HDQG-PolSAR-Vehicle-Recognition"
+preferred-citation:
+  type: article
+  title: "Physics-Informed Hierarchical Dual-Quantum Graph Learning for PolSAR Vehicle Recognition"
+  authors:
+    - family-names: Gunasekar
+      given-names: Sakthi Prabhu
+    - family-names: Rangarajan
+      given-names: Prasanna Kumar
+  journal: "IEEE Access"
+  year: 2026
+  doi: "10.1109/ACCESS.2026.3757204"
