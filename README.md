@@ -4,6 +4,12 @@
 
 This repository is being assembled for *Physics-Informed Hierarchical Dual-Quantum Graph Learning for PolSAR Vehicle Recognition* (IEEE Access), by S. P. Gunasekar and P. K. Rangarajan.
 
+## Architecture visualization
+
+[Watch the PI-HDQG architecture visualization on YouTube](https://youtu.be/6lSjD9Ph0E0)
+
+The video provides a visual overview of the physics-informed hierarchical dual-quantum graph learning architecture for PolSAR vehicle recognition. It complements the manuscript and is not a substitute for the reproducibility evidence below.
+
 ## Evidence reconciled against the manuscript
 
 | Study | Evidence | Verification |
